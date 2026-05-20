@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Image Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Image Gallery</h1>
+
+<!-- Category Buttons -->
+
+<div class="buttons">
+
+  <button onclick="filterSelection('all')">All</button>
+
+  <button onclick="filterSelection('nature')">Nature</button>
+
+  <button onclick="filterSelection('mountain')">Mountains</button>
+
+  <button onclick="filterSelection('ocean')">Ocean</button>
+
+  <button onclick="filterSelection('forest')">Forest</button>
+
+</div>
+
+<!-- Gallery -->
+
+<div class="gallery">
+
+  <!-- Nature -->
+  <img class="nature" src="https://picsum.photos/id/1015/400/300">
+
+  <img class="nature" src="https://picsum.photos/id/1024/400/300">
+
+  <img class="nature" src="https://picsum.photos/id/1040/400/300">
+
+  <!-- Mountains -->
+  <img class="mountain" src="https://picsum.photos/id/1002/400/300">
+
+  <img class="mountain" src="https://picsum.photos/id/1003/400/300">
+
+  <!-- Ocean -->
+  <img class="ocean" src="https://picsum.photos/id/1018/400/300">
+
+  <img class="ocean" src="https://picsum.photos/id/1035/400/300">
+
+  <img class="ocean" src="https://picsum.photos/id/1050/400/300">
+
+  <!-- Forest -->
+  <img class="forest" src="https://picsum.photos/id/1020/400/300">
+
+  <img class="forest" src="https://picsum.photos/id/1039/400/300">
+
+  <img class="forest" src="https://picsum.photos/id/106/400/300">
+
+</div>
+
+<!-- Lightbox -->
+
+<div class="lightbox" id="lightbox">
+
+  <span id="close">&times;</span>
+
+  <span id="prev">&#10094;</span>
+
+  <img id="lightbox-img">
+
+  <span id="next">&#10095;</span>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

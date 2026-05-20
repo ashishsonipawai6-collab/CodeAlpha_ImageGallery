@@ -1,0 +1,177 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+
+h1{
+  margin-bottom:40px;
+  color:#38bdf8;
+}
+
+.gallery{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+  gap:20px;
+
+  align-items:center;
+
+}
+
+.gallery img{
+
+  width:100%;
+
+  border-radius:15px;
+
+  cursor:pointer;
+
+  transition:0.4s;
+
+}
+
+.gallery img:hover{
+
+  transform:scale(1.08);
+
+  box-shadow:0 0 25px #38bdf8;
+
+}
+
+/* Lightbox */
+
+.lightbox{
+
+  position:fixed;
+
+  top:0;
+  left:0;
+
+  width:100%;
+  height:100vh;
+
+  background:rgba(0,0,0,0.9);
+
+  display:none;
+
+  justify-content:center;
+
+  align-items:center;
+
+}
+
+.lightbox img{
+
+  width:80%;
+  max-width:700px;
+
+  border-radius:15px;
+
+  animation:zoom 0.4s ease;
+
+}
+@keyframes zoom{
+
+  from{
+    transform:scale(0.5);
+    opacity:0;
+  }
+
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+
+}
+#close{
+
+  position:absolute;
+
+  top:20px;
+  right:40px;
+
+  font-size:40px;
+
+  cursor:pointer;
+
+  color:white;
+
+}
+
+/* Category Buttons */
+
+.buttons{
+
+  margin-bottom:40px;
+
+}
+
+.buttons button{
+
+  padding:12px 20px;
+
+  margin:10px;
+
+  border:none;
+
+  border-radius:8px;
+
+  background:#38bdf8;
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.4s;
+
+}
+
+.buttons button:hover{
+
+  background:#0284c7;
+
+  box-shadow:0 0 20px #38bdf8;
+
+}
+
+/* Next Prev Buttons */
+
+#prev,
+#next{
+
+  position:absolute;
+
+  top:50%;
+
+  transform:translateY(-50%);
+
+  font-size:50px;
+
+  color:white;
+
+  cursor:pointer;
+
+  padding:20px;
+
+}
+
+#prev{
+  left:20px;
+}
+
+#next{
+  right:20px;
+}
+
+ 
